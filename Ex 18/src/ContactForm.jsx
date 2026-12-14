@@ -1,4 +1,3 @@
-// ContactForm.jsx
 import { useState, useEffect } from 'react';
 
 const ContactForm = ({ dispatch, editingContact, setEditingContact }) => {
@@ -49,15 +48,16 @@ const ContactForm = ({ dispatch, editingContact, setEditingContact }) => {
       <h3>{isEditing ? 'Edit Contact' : 'Add New Contact'}</h3>
       <div>
         <label>
-          Name:
+          Name: 
           <input
             type="text"
             name="name"
             value={contact.name}
             onChange={handleChange}
             required
-          />
-        </label>
+            placeholder="Enter your name"
+          /> 
+        </label> 
       </div>
       <div>
         <label>
@@ -68,6 +68,7 @@ const ContactForm = ({ dispatch, editingContact, setEditingContact }) => {
             value={contact.email}
             onChange={handleChange}
             required
+            placeholder='Enter your email'
           />
         </label>
       </div>
@@ -80,6 +81,7 @@ const ContactForm = ({ dispatch, editingContact, setEditingContact }) => {
             value={contact.phone}
             onChange={handleChange}
             required
+            placeholder='Enter your phone number'
           />
         </label>
       </div>

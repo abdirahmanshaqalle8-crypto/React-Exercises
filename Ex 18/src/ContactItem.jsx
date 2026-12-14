@@ -20,3 +20,5 @@ const ContactItem = ({ contact, dispatch, setEditingContact }) => {
   };
   
   export default ContactItem;
+
+  
